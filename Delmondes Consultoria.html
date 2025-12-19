@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="pt-BR" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Soluções Contábeis | Seu Contador</title>
+    <!-- Tailwind CSS (Framework de Estilo) -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Ícones (FontAwesome) -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <style>
+        /* Personalizações extras */
+        .hero-bg {
+            background-image: linear-gradient(rgba(15, 23, 42, 0.8), rgba(15, 23, 42, 0.8)), url('https://images.unsplash.com/photo-1554224155-6726b3ff858f?ixlib=rb-4.0.3&auto=format&fit=crop&w=1920&q=80');
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed;
+        }
+        
+        .whatsapp-float {
+            position: fixed;
+            width: 60px;
+            height: 60px;
+            bottom: 40px;
+            right: 40px;
+            background-color: #25d366;
+            color: #FFF;
+            border-radius: 50px;
+            text-align: center;
+            font-size: 30px;
+            box-shadow: 2px 2px 3px #999;
+            z-index: 100;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            transition: all 0.3s ease;
+        }
+
+        .whatsapp-float:hover {
+            background-color: #1ebe57;
+            transform: scale(1.1);
+        }
+    </style>
+</head>
+<body class="bg-gray-50 text-slate-800 font-sans">
+
+    <!-- Navegação -->
+    <nav class="bg-white shadow-md fixed w-full z-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between h-16">
+                <div class="flex items-center">
+                    <!-- Ícone de Logo -->
+                    <i class="fa-solid fa-calculator text-blue-900 text-2xl mr-2"></i>
+                    <span class="font-bold text-xl text-slate-800">Wercolys Delmondes <span class="text-blue-900"></span></span>
+                </div>
+                <div class="hidden md:flex items-center space-x-8">
+                    <a href="#inicio" class="text-gray-600 hover:text-blue-900 font-medium">Início</a>
+                    <a href="#servicos" class="text-gray-600 hover:text-blue-900 font-medium">Serviços</a>
+                    <a href="#sobre" class="text-gray-600 hover:text-blue-900 font-medium">Sobre</a>
+                    <a href="#contato" class="bg-blue-900 text-white px-4 py-2 rounded-md hover:bg-blue-800 transition">Fale Conosco</a>
+                </div>
+                <!-- Menu Mobile Botão (Visual) -->
+                <div class="md:hidden flex items-center">
+                    <button class="text-gray-600 hover:text-blue-900 focus:outline-none">
+                        <i class="fa-solid fa-bars text-2xl"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section (Destaque) -->
+    <section id="inicio" class="hero-bg h-screen flex items-center justify-center text-center px-4">
+        <div class="max-w-4xl mx-auto text-white">
+            <h1 class="text-4xl md:text-6xl font-bold mb-6">Contabilidade Descomplicada para o seu Negócio</h1>
+            <p class="text-xl md:text-2xl mb-8 text-gray-200">Deixe a burocracia com a gente e foque no crescimento da sua empresa.</p>
+            <div class="flex flex-col md:flex-row justify-center gap-4">
+                <a href="https://wa.me/5563992363546?text=Olá,%20gostaria%20de%20uma%20consultoria%20contábil." target="_blank" class="bg-green-600 hover:bg-green-700 text-white font-bold py-3 px-8 rounded-lg transition shadow-lg flex items-center justify-center gap-2">
+                    <i class="fa-brands fa-whatsapp text-xl"></i> Agendar Consultoria
+                </a>
+                <a href="#servicos" class="bg-transparent border-2 border-white hover:bg-white hover:text-slate-900 text-white font-bold py-3 px-8 rounded-lg transition">
+                    Ver Serviços
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Seção de Serviços -->
+    <section id="servicos" class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl font-bold text-slate-900">Nossos Serviços</h2>
+                <p class="mt-4 text-gray-600">Soluções completas para Pessoa Física e Jurídica.</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <!-- Card 1 -->
+                <div class="bg-gray-50 p-8 rounded-xl shadow-sm hover:shadow-md transition border-t-4 border-blue-900">
+                    <div class="w-14 h-14 bg-blue-100 rounded-full flex items-center justify-center mb-6 text-blue-900">
+                        <i class="fa-solid fa-building text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3">Abertura de Empresas</h3>
+                    <p class="text-gray-600">Auxiliamos em todo o processo de abertura do seu CNPJ, escolha do regime tributário e regularização.</p>
+                </div>
+
+                <!-- Card 2 -->
+                <div class="bg-gray-50 p-8 rounded-xl shadow-sm hover:shadow-md transition border-t-4 border-blue-900">
+                    <div class="w-14 h-14 bg-blue-100 rounded-full flex items-center justify-center mb-6 text-blue-900">
+                        <i class="fa-solid fa-file-invoice-dollar text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3">Imposto de Renda</h3>
+                    <p class="text-gray-600">Declaração de IRPF com análise detalhada para evitar malha fina e garantir a melhor restituição.</p>
+                </div>
+
+                <!-- Card 3 -->
+                <div class="bg-gray-50 p-8 rounded-xl shadow-sm hover:shadow-md transition border-t-4 border-blue-900">
+                    <div class="w-14 h-14 bg-blue-100 rounded-full flex items-center justify-center mb-6 text-blue-900">
+                        <i class="fa-solid fa-chart-line text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3">Consultoria Financeira</h3>
+                    <p class="text-gray-600">BPO Financeiro, gestão de fluxo de caixa e assessoria para o crescimento saudável do seu negócio.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sobre / Diferenciais -->
+    <section id="sobre" class="py-20 bg-slate-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex flex-col md:flex-row items-center gap-12">
+                <div class="md:w-1/2">
+                    <img src="https://images.unsplash.com/photo-1556761175-5973dc0f32e7?ixlib=rb-4.0.3&auto=format&fit=crop&w=1632&q=80" alt="Reunião de negócios" class="rounded-lg shadow-xl">
+                </div>
+                <div class="md:w-1/2">
+                    <h2 class="text-3xl font-bold text-slate-900 mb-6">Por que escolher nossa assessoria?</h2>
+                    <div class="space-y-4">
+                        <div class="flex items-start">
+                            <i class="fa-solid fa-check text-green-500 mt-1 mr-3"></i>
+                            <p class="text-gray-700"><strong>Atendimento Humanizado:</strong> Você fala diretamente com o contador, sem robôs.</p>
+                        </div>
+                        <div class="flex items-start">
+                            <i class="fa-solid fa-check text-green-500 mt-1 mr-3"></i>
+                            <p class="text-gray-700"><strong>Tecnologia:</strong> Processos digitais para você não perder tempo com papelada.</p>
+                        </div>
+                        <div class="flex items-start">
+                            <i class="fa-solid fa-check text-green-500 mt-1 mr-3"></i>
+                            <p class="text-gray-700"><strong>Segurança:</strong> Sigilo absoluto e conformidade com as leis fiscais.</p>
+                        </div>
+                    </div>
+                    <div class="mt-8">
+                        <a href="https://wa.me/5563992363546?text=Olá,%20vim%20pelo%20site%20e%20quero%20tirar%20dúvidas." class="text-blue-900 font-bold hover:underline flex items-center">
+                            Saiba mais sobre nós <i class="fa-solid fa-arrow-right ml-2"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer / Contato -->
+    <footer id="contato" class="bg-slate-900 text-white py-12">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <div>
+                    <h4 class="text-xl font-bold mb-4">Escritório Contábil</h4>
+                    <p class="text-gray-400">Transformando números em estratégias para o seu sucesso.</p>
+                </div>
+                <div>
+                    <h4 class="text-xl font-bold mb-4">Contato</h4>
+                    <ul class="space-y-2 text-gray-400">
+                        <li><i class="fa-brands fa-whatsapp mr-2"></i> (63) 99236-3546</li>
+                        <li><i class="fa-regular fa-envelope mr-2"></i> delmondesconsultoria@gmail.com</li>
+                        <li><i class="fa-solid fa-location-dot mr-2"></i> Centro Comercial, Sala 101</li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="text-xl font-bold mb-4">Horário</h4>
+                    <p class="text-gray-400">Segunda a Sexta<br>08:00h às 18:00h</p>
+                </div>
+            </div>
+            <div class="border-t border-slate-800 mt-12 pt-8 text-center text-gray-500 text-sm">
+                &copy; 2025 Todos os direitos reservados. Desenvolvido por Luís David.
+            </div>
+        </div>
+    </footer>
+
+    <!-- Botão Flutuante do WhatsApp -->
+    <a href="https://wa.me/5563992363546?text=Olá,%20gostaria%20de%20falar%20com%20o%20contador." class="whatsapp-float" target="_blank">
+        <i class="fa-brands fa-whatsapp"></i>
+    </a>
+
+</body>
+</html>
